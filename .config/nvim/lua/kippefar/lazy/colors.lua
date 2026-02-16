@@ -1,16 +1,14 @@
 return {
   {
-    "sainnhe/everforest",
-    priority = 1000,
+    "sainnhe/gruvbox-material",
+    lazy = false,
+    priority = 1000, -- Ensures the theme loads before other UI elements
     config = function()
-      -- Set background and Everforest options
-      vim.o.background = "dark"
-      vim.g.everforest_background = "hard"
-      vim.g.everforest_enable_italic = 1
-      vim.g.everforest_better_performance = 1
-      -- Apply colorscheme
-      vim.cmd("colorscheme everforest")
+      -- Optional: You can configure the theme here before loading it
+      vim.g.gruvbox_material_enable_italic = true
+      vim.g.gruvbox_material_background = 'medium' -- 'hard', 'medium', or 'soft'
+      -- Apply the colorscheme
+      vim.cmd.colorscheme("gruvbox-material")
     end,
-  },
+  }
 }
-

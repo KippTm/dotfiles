@@ -4,13 +4,15 @@
 set $term kitty
 set $shell zsh
 set $browser firefox
+set $notes obsidian
 
 ### Mod key (usually the Super/Windows key) ###
 set $mod Mod4
 
 ### Launch stuff ###
 bindsym $mod+Return exec $term
-bindsym $mod+o exec $browser
+bindsym $mod+b exec $browser
+bindsym $mod+o exec $notes
 #bindsym $mod+d exec bemenu -p "Run: "
 bindsym $mod+d exec zsh -c 'swaymsg exec "$(dmenu_path | bemenu -p "Run:")"'
 
@@ -110,10 +112,10 @@ exec_always swaybg -i ~/fotos/bw-bg.jpg -m fill
 
 # Resize mode
 mode "resize" {
-    bindsym h resize shrink width 10px
-    bindsym j resize grow height 10px
-    bindsym k resize shrink height 10px
-    bindsym l resize grow width 10px
+    bindsym l resize shrink width 10px
+    bindsym k resize grow height 10px
+    bindsym j resize shrink height 10px
+    bindsym h resize grow width 10px
 
     # return to default mode
     bindsym Return mode "default"
