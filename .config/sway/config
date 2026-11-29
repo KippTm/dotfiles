@@ -38,7 +38,7 @@ bindsym XF86MonBrightnessDown exec brightnessctl set 5%-
 bindsym XF86MonBrightnessUp exec brightnessctl set +5%
 
 
-
+input type:touchpad dwt disabled
 
 
 ### Floating toggle ###

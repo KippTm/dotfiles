@@ -4,6 +4,9 @@
 # Path to your Oh My Zsh installation.
 export ZSH="$HOME/.oh-my-zsh"
 
+# Gemini api-key
+export GEMINI_API_KEY="AIzaSyAHaT6ECc2Vb9Mx_Cs1ZGzEHgFij5lx7bE"
+
 # Set name of the theme to load --- if set to "random", it will
 # load a random theme each time Oh My Zsh is loaded, in which case,
 # to know which specific one was loaded, run: echo $RANDOM_THEME
@@ -110,3 +113,22 @@ export LANG=en_DK.UTF-8
 # alias ohmyzsh="mate ~/.oh-my-zsh 
 
 alias dotfiles='/usr/bin/git --git-dir=$HOME/.dotfiles/ --work-tree=$HOME'
+export PATH="$PATH:$HOME/.local/share/flutter/bin"
+
+
+# Added by Antigravity CLI installer
+export PATH="/home/kipp/.local/bin:$PATH"
+export PATH="/home/kipp/.local/bin:$PATH"
+
+# Launch Antigravity in strict read-only Ask mode
+agy-ask() {
+	agy chat "/ask $*"
+}
+
+# Launch Antigravity in Plan-first mode
+agy-plan() {
+	agy chat "/plan $*"
+}
+
+# Standard Agent mode
+alias agy-agent="agy chat"
