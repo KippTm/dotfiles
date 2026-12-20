@@ -1,0 +1,134 @@
+2026-12-20T09:51:43.492258Z  INFO herdr::api::server: api server listening path=/home/kipp/.config/herdr/herdr.sock
+2026-12-20T09:51:43.494613Z  INFO herdr::persist::io: session file is missing event="persist.restore" subsystem="persist" outcome="missing" path=/home/kipp/.config/herdr/session.json
+2026-12-20T09:51:43.494698Z  INFO herdr::app: using pane scrollback configuration pane_scrollback_limit_bytes=10000000
+2026-12-20T09:51:43.580213Z  INFO herdr::logging: checking for updates event="update.check.start" subsystem="update" outcome="started"
+2026-12-20T09:51:43.580752Z  INFO herdr::logging: spawning pane terminal event="pane.spawn.start" subsystem="pane" outcome="started" pane_id=1 rows=40 cols=119 scrollback_limit_bytes=10000000
+2026-12-20T09:51:43.581501Z  INFO herdr::logging: pane child spawned event="pane.spawned" subsystem="pane" outcome="ok" pane_id=1 pid=5408
+2026-12-20T09:51:43.581671Z  INFO herdr::logging: workspace created event="workspace.create" subsystem="workspace" outcome="ok" workspace_id="w1" pane_id=1
+2026-12-20T09:51:43.581677Z  INFO herdr::logging: workspace focused event="workspace.focus" subsystem="workspace" outcome="ok" workspace_id="w1"
+2026-12-20T09:51:43.581681Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w1" tab_id="w1:t1"
+2026-12-20T09:51:43.581686Z  INFO herdr::server::headless::bootstrap: created startup workspace cwd=/home/kipp
+2026-12-20T09:51:43.581734Z  INFO herdr::server::headless: client protocol socket listening path=/home/kipp/.config/herdr/herdr-client.sock
+2026-12-20T09:51:43.581765Z  INFO herdr::server::headless::bootstrap: herdr server started api_socket=/home/kipp/.config/herdr/herdr.sock client_socket=/home/kipp/.config/herdr/herdr-client.sock
+2026-12-20T09:51:43.581849Z  INFO herdr::logging: herdr starting event="app.startup" subsystem="server" outcome="started" pid=5394
+2026-12-20T09:51:43.650234Z  INFO herdr::server::headless: client connected client_id=2 cols=119 rows=44 cell_width_px=13 cell_height_px=22 surface_active=true render_encoding=SemanticFrame
+2026-12-20T09:51:48.590500Z  INFO herdr::persist::writer: preserved session recovery copy event="persist.backup" subsystem="persist" outcome="ok" path=/home/kipp/.config/herdr/session.json backup_path=/home/kipp/.config/herdr/session-snapshots/session-000000000000000000001797760308587615132-5394-0.json
+2026-12-20T09:51:48.590540Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/home/kipp/.config/herdr/session.json workspaces=1
+2026-12-20T09:51:57.633224Z  INFO herdr::logging: integration action finished event="integration.action" subsystem="integration" outcome="ok" action="install" target="antigravity-cli"
+2026-12-20T09:52:16.348377Z  INFO herdr::server::headless: client detached client_id=2
+2026-12-20T09:52:50.805498Z  INFO herdr::server::headless: client connected client_id=4 cols=119 rows=44 cell_width_px=13 cell_height_px=22 surface_active=true render_encoding=SemanticFrame
+2026-12-20T09:52:57.616675Z  INFO herdr::logging: spawning pane terminal event="pane.spawn.start" subsystem="pane" outcome="started" pane_id=2 rows=42 cols=56 scrollback_limit_bytes=10000000
+2026-12-20T09:52:57.620780Z  INFO herdr::logging: pane child spawned event="pane.spawned" subsystem="pane" outcome="ok" pane_id=2 pid=5734
+2026-12-20T09:52:57.621303Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w1" tab_id="w1:t1"
+2026-12-20T09:53:01.184518Z  INFO herdr::pane: agent changed pane=2 previous_agent=None agent=Some(Antigravity) process=agy pgid=Some(5757)
+2026-12-20T09:53:02.633121Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/home/kipp/.config/herdr/session.json workspaces=1
+2026-12-20T09:53:32.050341Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w1" tab_id="w1:t1"
+2026-12-20T09:53:37.058984Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/home/kipp/.config/herdr/session.json workspaces=1
+2026-12-20T09:55:34.139351Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w1" tab_id="w1:t1"
+2026-12-20T09:55:39.146502Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/home/kipp/.config/herdr/session.json workspaces=1
+2026-12-20T09:56:36.125084Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/home/kipp/.config/herdr/session.json workspaces=1
+2026-12-20T09:57:22.901427Z  INFO herdr::logging: spawning pane terminal event="pane.spawn.start" subsystem="pane" outcome="started" pane_id=3 rows=44 cols=118 scrollback_limit_bytes=10000000
+2026-12-20T09:57:22.905356Z  INFO herdr::logging: pane child spawned event="pane.spawned" subsystem="pane" outcome="ok" pane_id=3 pid=6588
+2026-12-20T09:57:22.906158Z  INFO herdr::logging: workspace created event="workspace.create" subsystem="workspace" outcome="ok" workspace_id="w2" pane_id=3
+2026-12-20T09:57:22.906191Z  INFO herdr::logging: workspace focused event="workspace.focus" subsystem="workspace" outcome="ok" workspace_id="w2"
+2026-12-20T09:57:22.906216Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w2" tab_id="w2:t1"
+2026-12-20T09:57:27.432761Z  INFO herdr::logging: workspace focused event="workspace.focus" subsystem="workspace" outcome="ok" workspace_id="w2"
+2026-12-20T09:57:27.432826Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w2" tab_id="w2:t1"
+2026-12-20T09:57:27.891462Z  INFO herdr::logging: workspace focused event="workspace.focus" subsystem="workspace" outcome="ok" workspace_id="w1"
+2026-12-20T09:57:27.891519Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w1" tab_id="w1:t1"
+2026-12-20T09:57:27.891622Z  INFO herdr::logging: workspace focused event="workspace.focus" subsystem="workspace" outcome="ok" workspace_id="w1"
+2026-12-20T09:57:27.891639Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w1" tab_id="w1:t1"
+2026-12-20T09:57:30.033648Z  INFO herdr::logging: workspace focused event="workspace.focus" subsystem="workspace" outcome="ok" workspace_id="w2"
+2026-12-20T09:57:30.033717Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w2" tab_id="w2:t1"
+2026-12-20T09:57:30.033820Z  INFO herdr::logging: workspace focused event="workspace.focus" subsystem="workspace" outcome="ok" workspace_id="w2"
+2026-12-20T09:57:30.033838Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w2" tab_id="w2:t1"
+2026-12-20T09:57:35.040390Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/home/kipp/.config/herdr/session.json workspaces=2
+2026-12-20T09:57:44.776168Z  INFO herdr::logging: spawning pane terminal event="pane.spawn.start" subsystem="pane" outcome="started" pane_id=4 rows=42 cols=56 scrollback_limit_bytes=10000000
+2026-12-20T09:57:44.780115Z  INFO herdr::logging: pane child spawned event="pane.spawned" subsystem="pane" outcome="ok" pane_id=4 pid=6908
+2026-12-20T09:57:44.780683Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w2" tab_id="w2:t1"
+2026-12-20T09:57:46.841390Z  INFO herdr::pane: agent changed pane=4 previous_agent=None agent=Some(Antigravity) process=agy pgid=Some(6938)
+2026-12-20T09:57:49.789269Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/home/kipp/.config/herdr/session.json workspaces=2
+2026-12-20T10:02:44.767713Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w2" tab_id="w2:t1"
+2026-12-20T10:02:48.937751Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w2" tab_id="w2:t1"
+2026-12-20T10:02:53.946362Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/home/kipp/.config/herdr/session.json workspaces=2
+2026-12-20T10:05:44.695479Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w2" tab_id="w2:t1"
+2026-12-20T10:05:49.703719Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/home/kipp/.config/herdr/session.json workspaces=2
+2026-12-20T10:06:15.255271Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w2" tab_id="w2:t1"
+2026-12-20T10:06:20.263590Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/home/kipp/.config/herdr/session.json workspaces=2
+2026-12-20T10:06:24.556204Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w2" tab_id="w2:t1"
+2026-12-20T10:06:29.564758Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/home/kipp/.config/herdr/session.json workspaces=2
+2026-12-20T10:07:29.754165Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w2" tab_id="w2:t1"
+2026-12-20T10:07:31.546161Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w2" tab_id="w2:t1"
+2026-12-20T10:07:36.555330Z  INFO herdr::persist::writer: preserved session recovery copy event="persist.backup" subsystem="persist" outcome="ok" path=/home/kipp/.config/herdr/session.json backup_path=/home/kipp/.config/herdr/session-snapshots/session-000000000000000000001797761256550052041-5394-0.json
+2026-12-20T10:07:36.559514Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/home/kipp/.config/herdr/session.json workspaces=2
+2026-12-20T10:07:47.316205Z  INFO herdr::logging: workspace focused event="workspace.focus" subsystem="workspace" outcome="ok" workspace_id="w1"
+2026-12-20T10:07:47.316267Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w1" tab_id="w1:t1"
+2026-12-20T10:07:47.316391Z  INFO herdr::logging: workspace focused event="workspace.focus" subsystem="workspace" outcome="ok" workspace_id="w1"
+2026-12-20T10:07:47.316413Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w1" tab_id="w1:t1"
+2026-12-20T10:07:52.327625Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/home/kipp/.config/herdr/session.json workspaces=2
+2026-12-20T10:12:14.003983Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w1" tab_id="w1:t1"
+2026-12-20T10:12:19.012490Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/home/kipp/.config/herdr/session.json workspaces=2
+2026-12-20T10:12:19.806191Z  INFO herdr::logging: workspace focused event="workspace.focus" subsystem="workspace" outcome="ok" workspace_id="w2"
+2026-12-20T10:12:19.806259Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w2" tab_id="w2:t1"
+2026-12-20T10:12:19.806400Z  INFO herdr::logging: workspace focused event="workspace.focus" subsystem="workspace" outcome="ok" workspace_id="w2"
+2026-12-20T10:12:19.806428Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w2" tab_id="w2:t1"
+2026-12-20T10:12:22.340637Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w2" tab_id="w2:t1"
+2026-12-20T10:12:27.349066Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/home/kipp/.config/herdr/session.json workspaces=2
+2026-12-20T10:12:29.154445Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w2" tab_id="w2:t1"
+2026-12-20T10:12:34.162214Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/home/kipp/.config/herdr/session.json workspaces=2
+2026-12-20T10:12:48.644599Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w2" tab_id="w2:t1"
+2026-12-20T10:12:53.652262Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/home/kipp/.config/herdr/session.json workspaces=2
+2026-12-20T10:13:48.575269Z  INFO herdr::logging: spawning pane terminal event="pane.spawn.start" subsystem="pane" outcome="started" pane_id=5 rows=20 cols=56 scrollback_limit_bytes=10000000
+2026-12-20T10:13:48.580054Z  INFO herdr::logging: pane child spawned event="pane.spawned" subsystem="pane" outcome="ok" pane_id=5 pid=8859
+2026-12-20T10:13:48.580585Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w2" tab_id="w2:t1"
+2026-12-20T10:13:50.220017Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w2" tab_id="w2:t1"
+2026-12-20T10:13:55.227970Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/home/kipp/.config/herdr/session.json workspaces=2
+2026-12-20T10:15:20.588855Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w2" tab_id="w2:t1"
+2026-12-20T10:15:22.881773Z  INFO herdr::pane: agent changed pane=5 previous_agent=None agent=Some(Antigravity) process=agy pgid=Some(9201)
+2026-12-20T10:15:25.595105Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/home/kipp/.config/herdr/session.json workspaces=2
+2026-12-20T10:15:51.326848Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w2" tab_id="w2:t1"
+2026-12-20T10:15:56.336506Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/home/kipp/.config/herdr/session.json workspaces=2
+2026-12-20T10:16:00.333525Z  INFO herdr::logging: workspace focused event="workspace.focus" subsystem="workspace" outcome="ok" workspace_id="w1"
+2026-12-20T10:16:00.333607Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w1" tab_id="w1:t1"
+2026-12-20T10:16:00.333710Z  INFO herdr::logging: workspace focused event="workspace.focus" subsystem="workspace" outcome="ok" workspace_id="w1"
+2026-12-20T10:16:00.333729Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w1" tab_id="w1:t1"
+2026-12-20T10:16:05.340207Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/home/kipp/.config/herdr/session.json workspaces=2
+2026-12-20T10:16:35.401966Z  INFO herdr::logging: api request received event="api.request.start" subsystem="api" outcome="started" request_id="cli:server:reload-config" method="server.reload_config" changes_ui=true
+2026-12-20T10:16:35.402951Z  INFO herdr::logging: api request completed event="api.request.complete" subsystem="api" outcome="ok" request_id="cli:server:reload-config" method="server.reload_config"
+2026-12-20T10:16:53.306888Z  INFO herdr::logging: workspace focused event="workspace.focus" subsystem="workspace" outcome="ok" workspace_id="w2"
+2026-12-20T10:16:53.306961Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w2" tab_id="w2:t1"
+2026-12-20T10:16:53.307084Z  INFO herdr::logging: workspace focused event="workspace.focus" subsystem="workspace" outcome="ok" workspace_id="w2"
+2026-12-20T10:16:53.307102Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w2" tab_id="w2:t1"
+2026-12-20T10:16:58.314292Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/home/kipp/.config/herdr/session.json workspaces=2
+2026-12-20T10:17:00.510489Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w2" tab_id="w2:t1"
+2026-12-20T10:17:05.519061Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/home/kipp/.config/herdr/session.json workspaces=2
+2026-12-20T10:17:12.300702Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w2" tab_id="w2:t1"
+2026-12-20T10:17:17.309981Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/home/kipp/.config/herdr/session.json workspaces=2
+2026-12-20T10:21:26.951262Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w2" tab_id="w2:t1"
+2026-12-20T10:21:28.407069Z  INFO herdr::logging: workspace focused event="workspace.focus" subsystem="workspace" outcome="ok" workspace_id="w1"
+2026-12-20T10:21:28.407139Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w1" tab_id="w1:t1"
+2026-12-20T10:21:28.407261Z  INFO herdr::logging: workspace focused event="workspace.focus" subsystem="workspace" outcome="ok" workspace_id="w1"
+2026-12-20T10:21:28.407308Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w1" tab_id="w1:t1"
+2026-12-20T10:21:31.115311Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w1" tab_id="w1:t1"
+2026-12-20T10:21:36.122643Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/home/kipp/.config/herdr/session.json workspaces=2
+2026-12-20T10:21:43.582157Z  INFO herdr::logging: checking for updates event="update.check.start" subsystem="update" outcome="started"
+2026-12-20T10:22:01.798334Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w1" tab_id="w1:t1"
+2026-12-20T10:22:06.805623Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/home/kipp/.config/herdr/session.json workspaces=2
+2026-12-20T10:22:20.293721Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w1" tab_id="w1:t1"
+2026-12-20T10:22:25.301707Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/home/kipp/.config/herdr/session.json workspaces=2
+2026-12-20T10:22:38.772730Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w1" tab_id="w1:t1"
+2026-12-20T10:22:43.781438Z  INFO herdr::persist::writer: preserved session recovery copy event="persist.backup" subsystem="persist" outcome="ok" path=/home/kipp/.config/herdr/session.json backup_path=/home/kipp/.config/herdr/session-snapshots/session-000000000000000000001797762163776259787-5394-0.json
+2026-12-20T10:22:43.785185Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/home/kipp/.config/herdr/session.json workspaces=2
+2026-12-20T10:22:54.594965Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w1" tab_id="w1:t1"
+2026-12-20T10:22:56.686364Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w1" tab_id="w1:t1"
+2026-12-20T10:23:01.694624Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/home/kipp/.config/herdr/session.json workspaces=2
+2026-12-20T10:23:17.905945Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w1" tab_id="w1:t1"
+2026-12-20T10:23:20.255834Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w1" tab_id="w1:t1"
+2026-12-20T10:23:25.292021Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/home/kipp/.config/herdr/session.json workspaces=2
+2026-12-20T10:23:27.879002Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w1" tab_id="w1:t1"
+2026-12-20T10:23:30.409895Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w1" tab_id="w1:t1"
+2026-12-20T10:23:35.418269Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/home/kipp/.config/herdr/session.json workspaces=2
+2026-12-20T10:23:42.686039Z  INFO herdr::logging: spawning pane terminal event="pane.spawn.start" subsystem="pane" outcome="started" pane_id=6 rows=36 cols=98 scrollback_limit_bytes=10000000
+2026-12-20T10:23:42.687999Z  INFO herdr::logging: pane child spawned event="pane.spawned" subsystem="pane" outcome="ok" pane_id=6 pid=10566
+2026-12-20T10:23:58.749632Z  INFO herdr::logging: pane child exited event="pane.exit" subsystem="pane" outcome="completed" pane_id=6 status="ExitStatus { code: 0, signal: None }"
+2026-12-20T10:23:58.754171Z  INFO herdr::pane: pane session terminated pane=6 pid=10566 signal=Hangup

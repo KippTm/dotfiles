@@ -1,0 +1,102 @@
+{
+  "version": 3,
+  "workspaces": [
+    {
+      "id": "w1",
+      "custom_name": null,
+      "identity_cwd": "/home/kipp/.config/herdr",
+      "public_pane_numbers": {
+        "1": 1,
+        "2": 2
+      },
+      "next_public_pane_number": 3,
+      "public_tab_numbers": [
+        1
+      ],
+      "next_public_tab_number": 2,
+      "tabs": [
+        {
+          "custom_name": null,
+          "layout": {
+            "Split": {
+              "direction": "Horizontal",
+              "ratio": 0.5,
+              "first": {
+                "Pane": 1
+              },
+              "second": {
+                "Pane": 2
+              }
+            }
+          },
+          "panes": {
+            "2": {
+              "cwd": "/home/kipp/.config",
+              "agent_session": {
+                "source": "herdr:antigravity_cli",
+                "agent": "agy",
+                "kind": "id",
+                "value": "381c8013-4e4a-49d0-8afe-cc5bcd281d1a"
+              }
+            },
+            "1": {
+              "cwd": "/home/kipp/.config/herdr"
+            }
+          },
+          "zoomed": false,
+          "focused": 2,
+          "root_pane": 1
+        }
+      ],
+      "active_tab": 0
+    },
+    {
+      "id": "w2",
+      "custom_name": null,
+      "identity_cwd": "/home/kipp/fun/game/simple_man",
+      "public_pane_numbers": {
+        "4": 2,
+        "3": 1
+      },
+      "next_public_pane_number": 3,
+      "public_tab_numbers": [
+        1
+      ],
+      "next_public_tab_number": 2,
+      "tabs": [
+        {
+          "custom_name": null,
+          "layout": {
+            "Split": {
+              "direction": "Horizontal",
+              "ratio": 0.5,
+              "first": {
+                "Pane": 3
+              },
+              "second": {
+                "Pane": 4
+              }
+            }
+          },
+          "panes": {
+            "4": {
+              "cwd": "/home/kipp/fun/game/simple_man"
+            },
+            "3": {
+              "cwd": "/home/kipp/fun/game/simple_man"
+            }
+          },
+          "zoomed": false,
+          "focused": 3,
+          "root_pane": 3
+        }
+      ],
+      "active_tab": 0
+    }
+  ],
+  "active": 1,
+  "selected": 1,
+  "sidebar_width": null,
+  "sidebar_section_split": null,
+  "collapsed_space_keys": []
+}

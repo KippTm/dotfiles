@@ -1,0 +1,7 @@
+2026-12-20T09:51:43.590077Z  INFO herdr::logging: herdr starting event="app.startup" subsystem="client" outcome="started" pid=5393
+2026-12-20T09:51:43.590106Z  INFO herdr::client: connecting to server path=/home/kipp/.config/herdr/herdr-client.sock
+2026-12-20T09:51:43.650237Z  INFO herdr::client::handshake: endpoint handshake succeeded generation=1 server_version=0.9.5
+2026-12-20T09:52:16.351640Z  INFO herdr::logging: herdr exiting event="app.shutdown" subsystem="client" outcome="completed" pid=5393
+2026-12-20T09:52:50.773113Z  INFO herdr::logging: herdr starting event="app.startup" subsystem="client" outcome="started" pid=5706
+2026-12-20T09:52:50.773143Z  INFO herdr::client: connecting to server path=/home/kipp/.config/herdr/herdr-client.sock
+2026-12-20T09:52:50.805556Z  INFO herdr::client::handshake: endpoint handshake succeeded generation=1 server_version=0.9.5

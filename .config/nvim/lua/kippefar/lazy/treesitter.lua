@@ -1,46 +1,89 @@
 return {
     "nvim-treesitter/nvim-treesitter",
+    branch = "main",
+    lazy = false,
     build = ":TSUpdate",
     config = function()
-        require("nvim-treesitter.configs").setup({
-            -- A list of parser names, or "all"
-            ensure_installed = {
-                "vimdoc", "javascript", "typescript", "c", "lua", "rust",
-                "jsdoc", "bash", "go",
-            },
-
-            -- Install parsers synchronously (only applied to `ensure_installed`)
-            sync_install = false,
-
-            -- Automatically install missing parsers when entering buffer
-            -- Recommendation: set to false if you don"t have `tree-sitter` CLI installed locally
-            auto_install = true,
-
-            indent = {
-                enable = true
-            },
-
-            highlight = {
-                -- `false` will disable the whole extension
-                enable = true,
-
-                -- Setting this to true will run `:h syntax` and tree-sitter at the same time.
-                -- Set this to `true` if you depend on "syntax" being enabled (like for indentation).
-                -- Using this option may slow down your editor, and you may see some duplicate highlights.
-                -- Instead of true it can also be a list of languages
-                additional_vim_regex_highlighting = { "markdown" },
-            },
-        })
-
-        local treesitter_parser_config = require("nvim-treesitter.parsers").get_parser_configs()
-        treesitter_parser_config.templ = {
-            install_info = {
-                url = "https://github.com/vrischmann/tree-sitter-templ.git",
-                files = {"src/parser.c", "src/scanner.c"},
-                branch = "master",
-            },
+        local ts = require("nvim-treesitter")
+        local languages = {
+            "vimdoc",
+            "javascript",
+            "typescript",
+            "c",
+            "lua",
+            "rust",
+            "jsdoc",
+            "bash",
+            "go",
+            "templ",
+            "html",
+            "markdown",
+            "markdown_inline",
         }
 
+        ts.setup({})
+        ts.install(languages)
+
         vim.treesitter.language.register("templ", "templ")
-    end
+
+        local available = nil
+        local function is_available(lang)
+            if not available then
+                available = {}
+                for _, name in ipairs(ts.get_available()) do
+                    available[name] = true
+                end
+            end
+            return available[lang] == true
+        end
+
+        local function enable_treesitter(buf)
+            local ok = pcall(vim.treesitter.start, buf)
+            if ok then
+                vim.bo[buf].indentexpr = "v:lua.require'nvim-treesitter'.indentexpr()"
+            end
+            if vim.bo[buf].filetype == "markdown" then
+                vim.bo[buf].syntax = "on"
+            end
+            return ok
+        end
+
+        local install_tasks = {}
+
+        vim.api.nvim_create_autocmd("FileType", {
+            group = vim.api.nvim_create_augroup("kippefar-treesitter", { clear = true }),
+            callback = function(args)
+                local buf = args.buf
+                local ft = args.match
+                if ft == "" then
+                    return
+                end
+
+                local lang = vim.treesitter.language.get_lang(ft)
+                if not lang then
+                    return
+                end
+
+                if not vim.list_contains(ts.get_installed(), lang) and is_available(lang) then
+                    if not install_tasks[lang] then
+                        install_tasks[lang] = ts.install({ lang })
+                    end
+
+                    install_tasks[lang]:await(function(err, ok)
+                        if err or not ok then
+                            return
+                        end
+                        vim.schedule(function()
+                            if vim.api.nvim_buf_is_valid(buf) and vim.bo[buf].filetype == ft then
+                                enable_treesitter(buf)
+                            end
+                        end)
+                    end)
+                    return
+                end
+
+                enable_treesitter(buf)
+            end,
+        })
+    end,
 }

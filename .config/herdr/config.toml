@@ -1,0 +1,49 @@
+onboarding = false
+
+[theme]
+name = "gruvbox"
+
+[ui]
+# Create tabs immediately without interrupting for a name (rename later with Ctrl-b T)
+prompt_new_tab_name = false
+
+# Reclaim screen space for Neovim
+sidebar_collapsed_mode = "compact"
+pane_scrollbars = false
+hide_tab_bar_when_single_tab = true
+
+# Surface agents that need attention (blocked / done) first
+agent_panel_sort = "priority"
+status_indicators = "symbols"
+
+[ui.toast]
+delivery = "herdr"
+
+[keys]
+# Instant back-and-forth between Neovim and your last pane/agent
+cycle_pane_next = ""
+last_pane = "prefix+tab"
+
+# Fast workspace and agent navigation
+switch_workspace = "prefix+shift+1..9"
+previous_agent = "prefix+["
+next_agent = "prefix+]"
+
+# Worktree helper to pair with built-in Ctrl-b G (new_worktree)
+open_worktree = "prefix+alt+g"
+
+# Full Herdr + Neovim cheat sheet popup (Ctrl-b C; q or Esc to close)
+[[keys.command]]
+key = "prefix+shift+c"
+type = "popup"
+command = "nvim -R -M -c 'setlocal nonu nornu scl=no cc= laststatus=0' -c 'nnoremap <buffer> q :qa!<CR>' -c 'nnoremap <buffer> <Esc> :qa!<CR>' /home/kipp/.config/herdr/cheatsheet.md"
+width = "85%"
+height = "85%"
+
+# Token usage tracker popup (Ctrl-b u; Antigravity + Gemini CLI, color-coded by model)
+[[keys.command]]
+key = "prefix+u"
+type = "popup"
+command = "/home/kipp/.config/herdr/token-usage.py"
+width = "85%"
+height = "85%"

@@ -31,6 +31,9 @@ vim.opt.updatetime = 50
 
 vim.opt.colorcolumn = "80"
 
+-- Default netrw file explorer view (3 = tree style)
+vim.g.netrw_liststyle = 3
+
 vim.api.nvim_create_autocmd("FileType", {
     pattern = { "markdown", "text" },
     callback = function()
